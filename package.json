@@ -1,0 +1,12 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "Merges discontinuous time ranges within a given threshold.",
+  "main": "my-module.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Kritika Agrawal",
+  "license": "ISC"
+}
